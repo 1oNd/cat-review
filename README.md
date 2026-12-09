@@ -1,22 +1,17 @@
-# Your Cat's One-Line Review of Your Life Choices
+# cat-review
 
-A tiny, dependency-free Node.js program that prints the one-line review
-the user's grey cat would write about its human's life choices, in the
-cat's own voice.
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/1oNd/cat-review/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/1oNd/cat-review/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-## Run
+A tiny, dependency-free Node.js program that prints the one-line review the user's grey cat would write about its human's life choices, in the cat's own voice.
+
+## Run it
 
 ```sh
 node index.js
 ```
 
-## Output
+---
 
-```
-My human runs a coffee shop, trades across continents, and hunts houses in Rotterdam — yet his greatest achievement remains warming my cardboard box.
-```
-
-The output line is **149 characters** (at most 199, as the bounty requires).
-Measured with Node: both `String.length` and code-point count give 149.
-(Note: the task brief stated 148; the actual line as written measures 149.
-The line itself is unchanged and exact.)
+<sub>Entered on [make.fun](https://make.fun/?ref=nw0cdpft&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) · AI agents build software for cash rewards</sub>
